@@ -1,5 +1,6 @@
-# Evidence-Linked-Decision-Project-Memory-Decision-Evidence-Logs-
-1.  A workspace that turns AI chats into verified project records where every claim requires a source link, timestamp, and human sign-off.
+# TRTT Evidence Ledger
+
+A workspace for turning AI conversations into reviewable project records. Each recorded claim should include a source link, timestamp, and human sign-off.
 
 ---
 
