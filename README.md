@@ -1,6 +1,25 @@
 # TRTT Evidence Ledger
 
 A workspace for turning AI conversations into reviewable project records. Each recorded claim should include a source link, timestamp, and human sign-off.
+# Evidence-Linked-Decision-Project-Memory-Decision-Evidence-Logs-
+
+## 👑 DIAMOND KING ASSISTANT — AI COLLABORATOR
+
+<div align="center">
+
+**DIAMOND KING ASSISTANT**
+
+AI collaborator for TRTT VOYAGE, working under **ABU TAHER — Human Owner**.
+
+Supports repository research, planning, documentation, implementation assistance, and evidence review within Owner-authorized scope. The human Owner retains final authority; the assistant does not claim human identity, self-approve, merge, or bypass repository rules, required reviews, or security controls.
+
+**HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+[Collaboration charter and working boundaries](https://github.com/TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE/pull/637)
+
+</div>
+
+1.  A workspace that turns AI chats into verified project records where every claim requires a source link, timestamp, and human sign-off.
 
 ---
 
