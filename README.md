@@ -1,3 +1,6 @@
+# TRTT Evidence Ledger
+
+A workspace for turning AI conversations into reviewable project records. Each recorded claim should include a source link, timestamp, and human sign-off.
 # Evidence-Linked-Decision-Project-Memory-Decision-Evidence-Logs-
 
 ## 👑 DIAMOND KING ASSISTANT — AI COLLABORATOR
